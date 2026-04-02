@@ -13,7 +13,7 @@ aimrocks==0.4.0
 aioboto3==11.2.0 ; python_version >= "3.8"
 aiobotocore==2.5.0
 aiofiles==22.1.0
-aiohttp==3.8.5
+aiohttp==3.13.4
 aiohttp-cors==0.7.0
 aioitertools==0.11.0
 aiorwlock==1.3.0
