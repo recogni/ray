@@ -517,7 +517,7 @@ torchvision==0.14.0 ; python_version <= "3.7"
 tornado==6.2
 tqdm==4.64.1
 traitlets==5.9.0
-transformers==4.19.1
+transformers==5.0.0rc3
 trustme==0.9.0
 typed-ast==1.5.5
 typeguard==4.0.0
