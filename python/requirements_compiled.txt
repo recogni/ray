@@ -422,7 +422,7 @@ pytest-sugar==0.9.5
 pytest-timeout==2.1.0
 pytest-virtualenv==1.7.0
 python-dateutil==2.8.2
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 python-jose==3.3.0
 python-json-logger==2.0.7
 python-lsp-jsonrpc==1.0.0
