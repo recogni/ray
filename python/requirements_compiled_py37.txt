@@ -232,7 +232,7 @@ jupyter-server-mathjax==0.2.6
 jupyter-server-ydoc==0.6.1
 jupyter-sphinx==0.3.2
 jupyter-ydoc==0.2.5
-jupyterlab==3.6.1
+jupyterlab==4.5.7
 jupyterlab-pygments==0.2.2
 jupyterlab-server==2.24.0
 jupyterlab-widgets==1.1.5
