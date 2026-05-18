@@ -12,7 +12,7 @@ keras==2.11.0
 # Torch addons
 torchvision==0.14.0
 
-pytorch-lightning==1.6.5
+pytorch-lightning==2.6.1
 
 # Upstream libraries
 lightgbm_ray==0.1.8
